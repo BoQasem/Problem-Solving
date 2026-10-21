@@ -1,0 +1,9 @@
+# Normalise line endings so diffs stay clean across Windows and Linux.
+* text=auto
+
+*.cpp    text eol=lf
+*.js     text eol=lf
+*.md     text eol=lf
+*.html   text eol=lf
+*.json   text eol=lf
+*.yml    text eol=lf
